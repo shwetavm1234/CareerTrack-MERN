@@ -161,3 +161,19 @@ The assessment explicitly asks for 3–5 real development activities completed w
 
 - This is a complete source-code starter for the assessment, not a deployed public website. You must configure MongoDB, install dependencies, run it, test it and deploy it if a live demo is required.
 - Never commit `.env`, database credentials, JWT secrets or real user passwords.
+## Screenshots
+
+### Login Page
+![Login Page](screenshots/Login%20page.jpeg)
+
+### Registration Page
+![Registration Page](screenshots/Registration%20page.jpeg)
+
+### Dashboard
+![Dashboard](screenshots/Dashboard.jpeg)
+
+### Add Application
+![Add Application](screenshots/add-application%20page.jpeg)
+
+### Application Tracking
+![Application Tracking](screenshots/application-tracking-page.jpeg)
